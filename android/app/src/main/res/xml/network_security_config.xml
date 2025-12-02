@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- 
+    Aturan ini memberitahu Android untuk "mempercayai" 
+    koneksi ke i.ibb.co, dan mengizinkan 'cleartext' 
+    (http) jika ada redirect.
+    -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">i.ibb.co</domain>
+        <!-- Menambahkan .com juga untuk jaga-jaga jika ada link salah -->
+        <domain includeSubdomains="true">i.ibb.co.com</domain> 
+    </domain-config>
+    
+    <!-- Aturan cadangan untuk mengizinkan http lain jika perlu -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
